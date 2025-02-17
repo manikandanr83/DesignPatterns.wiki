@@ -1,3 +1,3 @@
 Welcome to the DesignPatterns wiki!
 
-The Gang of Design Patterns Implemenmted in C#
+The Gang of Design Patterns Implemented in C#
